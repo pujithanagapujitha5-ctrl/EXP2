@@ -1,0 +1,26 @@
+cd ~/os-lab/s2
+
+printf "Permission demo\n" > access.txt
+ls -l access.txt
+
+chmod u=rw,g=r,o= access.txt
+ls -l access.txt
+
+chmod 640 access.txt
+ls -l access.txt
+
+chmod u+x access.txt
+ls -l access.txt
+
+chmod go-w access.txt
+ls -l access.txt
+
+chmod 600 access.txt
+ls -l access.txt
+
+id
+
+chown "$(id -un):$(id -gn)" access.txt
+ls -l access.txt
+
+umask

@@ -1,0 +1,24 @@
+#!/bin/bash
+
+dirname="myfiles"
+
+echo "File Management Script"
+
+mkdir -p "$dirname"
+
+for i in 1 2 3
+do
+    touch "$dirname/file$i.txt"
+done
+
+if [ -d "$dirname" ]
+then
+    echo "Directory created successfully"
+else
+    echo "Directory not found"
+fi
+
+echo "Files in directory:"
+ls "$dirname"
+
+echo "File management completed"
